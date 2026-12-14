@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costos · Toluca → Acuario Michin</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<section>
+<h2><i class="bi bi-cash-coin"></i> Costo por persona</h2>
+<label for="orig">Estación de abordaje del tren</label>
+<select id="orig"><option value="70">Lerma ($70)</option><option value="80">Metepec ($80)</option><option value="90" selected>Toluca Centro ($90)</option><option value="100">Zinacantepec ($100)</option></select>
+<label for="pass">Pase del acuario</label>
+<select id="pass"></select>
+<label for="trip">Viaje</label>
+<select id="trip"><option value="2" selected>Ida y vuelta</option><option value="1">Solo ida</option></select>
+<label for="card">Tarjeta de Movilidad Integrada</label>
+<select id="card"><option value="0" selected>Ya tengo tarjeta</option><option value="15">Necesito comprarla (+$15)</option></select>
+<label for="mb">Metrobús L6 desde Martín Carrera</label>
+<select id="mb"><option value="0" selected>Voy caminando</option><option value="6">Sí, tomo Metrobús (+$6 por trayecto)</option></select>
+<div style="margin-top:10px" id="brk"></div>
+<div class="total"><span>Total por persona</span><span id="tot"></span></div>
+<p class="note">Metro $5 por trayecto (transbordo L1→L4 incluido). El tren no aplica descuentos de estudiante ni INAPAM.</p>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="js/nav.js"></script>
+<script src="js/data.js"></script><script src="js/costos.js"></script>
+</body>
+</html>
