@@ -7,13 +7,10 @@ var PASSES = [
   {n:"Michin Tarde de Viernes", p:199, w:"Desde 5:00 pm", a:1020, b:1440, d:"No disponible por ahora; sujeto a condiciones.", i:"bi-lock-fill", off:true}
 ];
 
-/* Días del viaje: primeros dos fines de semana (edita aquí las fechas).
+/* Fecha del viaje: sábado 9 de enero de 2027.
    open = minuto en que abre El Insurgente ese día (sábado 6:00, domingo 7:00). */
 var DIAS = [
-  {l:"Sáb 19 dic", f:"Sábado 19 de diciembre de 2026", open:360},
-  {l:"Dom 20 dic", f:"Domingo 20 de diciembre de 2026", open:420},
-  {l:"Sáb 26 dic", f:"Sábado 26 de diciembre de 2026", open:360},
-  {l:"Dom 27 dic", f:"Domingo 27 de diciembre de 2026", open:420}
+  {l:"Sáb 9 ene", f:"Sábado 9 de enero de 2027", open:360}
 ];
 
 /* Hora límite para estar de regreso en Toluca (7:00 pm). NO NEGOCIABLE. */

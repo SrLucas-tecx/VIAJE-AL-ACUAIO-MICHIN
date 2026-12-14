@@ -97,3 +97,12 @@ a.btn.dl{background:transparent;color:var(--ac);border:2px solid var(--ac);margi
 .segs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
 .seg{flex:1;min-width:160px;padding:10px 12px;border-radius:10px;border:2px solid var(--ac);background:transparent;color:var(--ac);font-weight:700;font-size:.95rem;cursor:pointer}
 .seg.on{background:var(--ac);color:#fff}
+
+/* Banner de formulario e iframe */
+.cta{display:flex;align-items:center;gap:14px;background:var(--ac);color:#fff;text-decoration:none;padding:14px 16px;border-radius:16px;margin:14px 0;box-shadow:0 6px 18px rgba(31,111,235,.35)}
+.cta>i:first-child{font-size:1.8rem}
+.cta span{flex:1;display:flex;flex-direction:column}
+.cta b{font-size:1.1rem}
+.cta small{opacity:.9}
+.formbox{margin-top:12px;border:1px solid var(--bd);border-radius:12px;overflow:hidden;background:#fff}
+.formbox iframe{display:block;width:100%;height:720px;border:0}
