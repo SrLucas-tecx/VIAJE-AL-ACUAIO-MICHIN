@@ -1,5 +1,5 @@
 /* Service worker: guarda la app para abrirla sin conexión. Sube el número de versión al cambiar archivos. */
-var CACHE = "michin-trip-v3";
+var CACHE = "michin-trip-v5";
 var FILES = [
   "./", "index.html", "costos.html", "acuario.html", "mapa.html", "itinerario.html", "abordaje.html", "formulario.html",
   "css/styles.css",

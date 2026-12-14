@@ -92,8 +92,8 @@ a.btn.dl{background:transparent;color:var(--ac);border:2px solid var(--ac);margi
 
 /* Logo y selector de modo */
 .brand{display:flex;align-items:center;gap:8px}
-.brand img{border-radius:10px;display:block}
-.logo-hero{display:block;margin:0 auto 6px;border-radius:26px;box-shadow:0 8px 22px rgba(27,79,216,.35)}
+.brand img{display:block}
+.logo-hero{display:block;margin:0 auto 6px}
 .segs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
 .seg{flex:1;min-width:160px;padding:10px 12px;border-radius:10px;border:2px solid var(--ac);background:transparent;color:var(--ac);font-weight:700;font-size:.95rem;cursor:pointer}
 .seg.on{background:var(--ac);color:#fff}
