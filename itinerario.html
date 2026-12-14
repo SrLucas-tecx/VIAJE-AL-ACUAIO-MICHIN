@@ -5,17 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Itinerario · Toluca → Acuario Michin</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="icon" type="image/svg+xml" href="img/logo.svg">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 <div id="site-header"></div>
 <main>
 <section>
-<h2><i class="bi bi-stopwatch-fill"></i> Itinerario (ida)</h2>
-<label for="dep">Hora de salida del tren</label>
+<h2 id="idaTitle"></h2>
+<div id="modo-iti"></div>
+<div id="wrap-est"><label for="est">Estación de Metro donde estás</label><select id="est"></select></div>
+<label for="day">Día del viaje (fines de semana)</label>
+<select id="day"></select>
+<label for="dep" id="depLabel">Hora de salida</label>
 <select id="dep"></select>
 <ul class="tl" id="tl" style="margin-top:8px"></ul>
 <p class="note" id="fit"></p>
+<p class="note">El tren y el Metro abren a las 6:00 am los sábados y a las 7:00 am los domingos. El tren pasa cada 10 a 15 min aprox.</p>
+</section>
+
+<section id="regreso">
+<h2><i class="bi bi-arrow-left-circle-fill"></i> Regreso</h2>
+<div class="deadline" id="dl"><i class="bi bi-alarm-fill"></i> Debes estar en Toluca antes de las 7:00 pm</div>
+<label for="ret">Hora de salida del acuario</label>
+<select id="ret"></select>
+<div id="verdict" style="margin-top:8px"></div>
+<ul class="tl" id="tl2" style="margin-top:8px"></ul>
+<p class="note" id="regnote"></p>
 </section>
 </main>
 <div id="site-footer"></div>
